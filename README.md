@@ -1,7 +1,8 @@
+
 # EdTech Competitor Analysis & Keyword Research
 
 ## Project Overview
-This project focuses on conducting Competitor Analysis and Keyword Research for an EdTech brand using Google Trends and Ubersuggest.
+This project focuses on competitor analysis and keyword research for an EdTech brand using Google Trends and Ubersuggest.
 
 ## Objectives
 - Identify major competitors in the EdTech industry.
@@ -10,9 +11,15 @@ This project focuses on conducting Competitor Analysis and Keyword Research for 
 - Formulate target keyword clusters.
 - Provide on-page SEO recommendations.
 
+## Competitor Analysis
+The selected EdTech competitors are:
+- Coursera
+- Udemy
+- Simplilearn
+
 ## Tools Used
-- Google Trends – To analyze keyword popularity and search trends.
-- Ubersuggest – To research keyword search volume, SEO difficulty, and keyword ideas.
+- **Google Trends:** Analyze keyword popularity and search interest over time.
+- **Ubersuggest:** Research keyword search volume, SEO difficulty and keyword suggestions.
 
 ## Project Deliverables
 1. Competitor Analysis
@@ -35,10 +42,10 @@ This project focuses on conducting Competitor Analysis and Keyword Research for 
 - Transactional
 
 ## Expected Outcome
-To understand search audience behavior, identify valuable keywords, improve website visibility, and develop an effective SEO strategy for an EdTech brand.
+To understand search audience behavior, identify valuable keywords, improve website visibility and develop an effective SEO strategy for an EdTech brand.
 
 ## Conclusion
-This research provides a foundation for improving search engine rankings, reaching the target audience, and increasing organic traffic through effective keyword targeting and on-page SEO strategies.
+This research provides a foundation for improving search engine rankings, reaching the target audience and increasing organic traffic through effective keyword targeting and on-page SEO strategies.
 
 ## References
 - Google Trends: https://trends.google.com/trends/
